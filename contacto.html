@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TIC + Física | Contacto</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contacto">
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">TIC⚡Física</span>
+      <span class="tagline">Tecnología para aprender mejor</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link" data-item="inicio">Inicio</a>
+      <a href="tic.html" class="nav__link" data-item="tic">TIC</a>
+      <a href="fisica.html" class="nav__link" data-item="fisica">Física + TIC</a>
+      <a href="actividades.html" class="nav__link" data-item="actividades">Actividades</a>
+      <a href="contacto.html" class="nav__link" data-item="contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Contacto</h1>
+    <p>Si querés más información o enviar comentarios, completá el formulario:</p>
+    
+    <!-- Formulario con Formsubmit -->
+    <form id="contactForm" class="form"
+          action="https://formsubmit.co/arandanoel1@gmail.com" 
+          method="POST">
+      
+      <!-- Redirigir a "gracias.html" tras enviar (opcional) -->
+      <input type="hidden" name="_next" value="gracias.html">
+      <input type="hidden" name="_captcha" value="false">
+
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="apellido">Apellido:</label>
+      <input type="text" id="apellido" name="apellido" required />
+
+      <label for="correo">Correo electrónico:</label>
+      <input type="email" id="correo" name="correo" required />
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+
+    <!-- Mensaje de feedback -->
+    <div id="respuesta" class="muted" aria-live="polite" style="margin-top:0.5rem;"></div>
+
+    <img src="img/contacto.jpg" alt="Contacto educativo" 
+         style="margin-top:1rem; max-width:50%; border-radius:8px;">
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 TIC + Física — Hecho con HTML, CSS y JS</small>
+  </footer>
+
+  <!-- Script para mostrar mensaje antes de enviar -->
+  <script>
+    const form = document.getElementById('contactForm');
+    const respuesta = document.getElementById('respuesta');
+
+    form.addEventListener('submit', function(e) {
+      respuesta.textContent = "Enviando mensaje…";
+    });
+  </script>
+</body>
+</html>

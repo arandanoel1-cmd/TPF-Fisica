@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Actividades | Quiz y prácticas</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="actividades">
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">TIC⚡Física</span>
+      <span class="tagline">Tecnología para aprender mejor</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link" data-item="inicio">Inicio</a>
+      <a href="tic.html" class="nav__link" data-item="tic">TIC</a>
+      <a href="fisica.html" class="nav__link" data-item="fisica">Física + TIC</a>
+      <a href="actividades.html" class="nav__link" data-item="actividades">Actividades</a>
+      <a href="contacto.html" class="nav__link" data-item="contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Actividades Interactivas</h1>
+
+    <!-- Quiz con retroalimentación -->
+    <section id="quiz" class="panel card">
+      <h2>Quiz rápido: TIC en Física</h2>
+      <p class="muted">Responde y al final verás tu puntaje y retroalimentación.</p>
+
+      <form id="quizForm" class="quiz">
+        <div class="q">
+          <p><strong>1.</strong> ¿Qué ventaja clave aportan las simulaciones al enseñar movimiento circular?</p>
+          <label><input type="radio" name="q1" value="b" /> Facilitan la visualización y manipulación de variables en tiempo real.</label>
+          <label><input type="radio" name="q1" value="a" /> Permiten ver resultados sin necesidad de modelos.</label>
+          <label><input type="radio" name="q1" value="c" /> Reemplazan completamente la experiencia de laboratorio.</label>
+        </div>
+
+        <div class="q">
+          <p><strong>2.</strong> Para estimar la aceleración con el celular, ¿qué sensor usarías?</p>
+          <label><input type="radio" name="q2" value="b" /> Acelerómetro</label>
+          <label><input type="radio" name="q2" value="a" /> GPS</label>
+          <label><input type="radio" name="q2" value="c" /> Cámara frontal</label>
+        </div>
+
+        <div class="q">
+          <p><strong>3.</strong> En análisis de video, ¿qué se obtiene al seguir un punto cuadro a cuadro?</p>
+          <label><input type="radio" name="q3" value="b" /> Series temporales de posición para modelar velocidad y aceleración</label>
+          <label><input type="radio" name="q3" value="a" /> Una estimación cualitativa del color</label>
+          <label><input type="radio" name="q3" value="c" /> El valor exacto de la fuerza neta</label>
+        </div>
+
+        <button type="submit" class="btn">Corregir</button>
+      </form>
+
+      <div id="quizResult" class="quiz-result" hidden></div>
+    </section>
+
+    <!-- Mini práctica -->
+    <section class="panel card">
+      <h2>Mini práctica guiada</h2>
+      <p>Elegí una opción y seguí las consignas:</p>
+      <div class="btn-row">
+        <button class="btn" data-task="ascensor">Ascensor (Fuerza aparente)</button>
+        <button class="btn btn--ghost" data-task="calesita">Calesita (MCU y fuerza centrípeta)</button>
+      </div>
+      <ol id="taskOutput" class="task-list"></ol>
+    </section>
+
+    <!-- Multimedia extra -->
+    <section class="panel card">
+      <h2>Refuerzo visual</h2>
+      <p>Mirá cómo se analiza un movimiento con Tracker:</p>
+
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/m1e7b-_tc0Y?si=pi0HDYXXlWDIKdpz" 
+title="YouTube video player" frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 TIC + Física</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

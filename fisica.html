@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Física + TIC | Ejemplos didácticos</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="fisica">
+  <header class="site-header">
+    <div class="brand">
+      <span class="logo">TIC⚡Física</span>
+      <span class="tagline">Tecnología para aprender mejor</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html" class="nav__link" data-item="inicio">Inicio</a>
+      <a href="tic.html" class="nav__link" data-item="tic">TIC</a>
+      <a href="fisica.html" class="nav__link" data-item="fisica">Física + TIC</a>
+      <a href="actividades.html" class="nav__link" data-item="actividades">Actividades</a>
+      <a href="contacto.html" class="nav__link" data-item="contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Aplicaciones de TIC en Física</h1>
+
+    <section id="simulaciones" class="panel">
+      <h2>Simulaciones (MRU, MRUa y MCU)</h2>
+      <p>Usá simulaciones para explorar cómo cambian posición, velocidad y aceleración al variar fuerza, masa o radio.</p>
+      <img src="img/fisica-simulacion.jpg" alt="Simulación de Física" class="img-small">
+
+      <div class="btn-row">
+        <a class="btn" target="_blank" rel="noopener" href="https://phet.colorado.edu/">Abrir simuladores</a>
+        <button class="btn btn--ghost" data-demo="mru">Demostración MRU/A</button>
+      </div>
+
+      <div id="demo-sim" class="demo-sim" hidden>
+        <div class="demo-sim__bar">
+          <label>aceleración (m/s²)
+            <input id="aInput" type="range" min="-2" max="2" step="0.1" value="0.5" />
+          </label>
+          <label>tiempo (s)
+            <input id="tInput" type="range" min="1" max="10" step="1" value="6" />
+          </label>
+          <button id="runDemo" class="btn">Simular</button>
+        </div>
+        <pre id="demoOutput" class="terminal">Listo para simular...</pre>
+      </div>
+    </section>
+
+    <section id="sensores" class="panel">
+      <h2>Uso de sensores del celular</h2>
+      <p>Medí aceleración en un ascensor o en una calesita con el acelerómetro del teléfono. Luego graficá los datos.</p>
+      <ul class="checklist">
+        <li>Diseñá la toma de datos: intervalo, posición del sensor, seguridad.</li>
+        <li>Contrastá con un modelo (F=ma) y comentá discrepancias.</li>
+      </ul>
+      <img src="img/celular-acelerometro.jpg" alt="Uso del celular como acelerómetro" class="img-small">
+    </section>
+
+    <section class="panel">
+      <h2>Análisis de video (Tracker)</h2>
+      <p>Registrá un lanzamiento oblicuo y analizá la trayectoria cuadro a cuadro.</p>
+      <img src="img/tracker-analisis.jfif" alt="Análisis de movimiento con Tracker" class="img-small">
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 TIC + Física</small>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+
